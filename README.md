@@ -37,6 +37,7 @@ Run a file with `r` and its **full path** (only `.hbin` files):
 ```
 r /Users/you/hbin/examples/plus/hi.hbin
 ```
+**(this only works in the raw hbin files)**
 
 Save what you type after a `w` line:
 
