@@ -1,3 +1,4 @@
+this is made by `Claude`, it didn't find bugs. hard language trust
 # HBin
 
 HBin is a tiny esoteric language that you write in **hex digits**. It comes in two versions, plus a small editor window:
