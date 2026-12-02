@@ -1,4 +1,4 @@
-"i found an way to communicate with other languages using HBin±, and a possible security bug! Fixing it."
+**i found an way to communicate with other languages using HBin±, and a possible security bug! Fixing it.**
 this is made by `Claude`, it didn't find bugs. hard language trust
 # HBin
 
