@@ -44,6 +44,7 @@ Save what you type after a `w` line:
 w /Users/you/hi.hbin
 1048 7001 1069 7001
 ```
+**(that no longer works)**
 
 ## HBin+ in a nutshell
 
